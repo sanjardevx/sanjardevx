@@ -192,6 +192,7 @@ mindmap
 <!-- Contact -->
 ## Feel free to drop me a line 📬
 
+<a href="https://sanjardevx.dev"><img src="https://img.shields.io/static/v1?message=Portfolio&logo=googlechrome&label=&color=4F46E5&logoColor=white&labelColor=&style=for-the-badge" height="30" alt="Portfolio" /></a>
 <a href="https://www.linkedin.com/in/sanjar-kurbonaliyev-9bbb77309"><img src="https://img.shields.io/static/v1?message=LinkedIn&logo=linkedin&label=&color=0077B5&logoColor=white&labelColor=&style=for-the-badge" height="30" alt="LinkedIn" /></a>
 <a href="https://mail.google.com/mail/?view=cm&fs=1&to=sanjardevx@gmail.com"><img src="https://img.shields.io/static/v1?message=Gmail&logo=gmail&label=&color=D14836&logoColor=white&labelColor=&style=for-the-badge" height="30" alt="Gmail" /></a>
 <a href="https://github.com/sanjardevx"><img src="https://img.shields.io/static/v1?message=GitHub&logo=github&label=&color=24292e&logoColor=white&labelColor=&style=for-the-badge" height="30" alt="GitHub" /></a>
