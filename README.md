@@ -11,7 +11,7 @@
 
 #### 🧑‍💻 Seoul-based Full-Stack & AI Engineer
 #### 💼 3+ years of experience in Poland 🇵🇱 and Uzbekistan 🇺🇿
-#### 🎓 Senior CSE student at Sejong University
+#### 🎓 B.S. Computer Science & Engineering, Sejong University (2023–2027)
 #### 🛠️ Building web apps end to end: API, database, frontend and deploy
 #### 🤖 Exploring AI lately: LLMs and computer vision
 #### 🌱 Into clean code, good UX and shipping real products
@@ -103,8 +103,9 @@ mindmap
 ```diff
 @@  Experience  @@
 + 3+ years: Poland · Uzbekistan
-@@  Right Now  @@
-+ Senior CSE @ Sejong University
+
+@@  Education  @@
++ B.S. CSE @ Sejong University (2023–2027)
 + Capstone: Physical AI scene understanding
 
 @@  Shipped  @@
