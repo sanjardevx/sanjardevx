@@ -10,12 +10,12 @@
 <br>
 
 #### 🧑‍💻 Seoul-based Full-Stack & AI Engineer
-#### 💼 3+ years of experience in Poland 🇵🇱 and Uzbekistan 🇺🇿
+#### 💼 4+ years of experience in Poland 🇵🇱 and Uzbekistan 🇺🇿
 #### 🎓 B.S. Computer Science & Engineering, Sejong University (2023–2027)
 #### 🛠️ Building web apps end to end: API, database, frontend and deploy
 #### 🤖 Exploring AI lately: LLMs and computer vision
 #### 🌱 Into clean code, good UX and shipping real products
-#### 🇰🇷 서울 거주 풀스택 · AI 개발자 | 폴란드·우즈베키스탄 3년+ 경력 | 세종대학교 컴퓨터공학 | TypeScript · Python · LLM
+#### 🇰🇷 서울 거주 풀스택 · AI 개발자 | 폴란드·우즈베키스탄 4년+ 경력 | 세종대학교 컴퓨터공학 | TypeScript · Python · LLM
 
 <br clear="right">
 
@@ -102,7 +102,7 @@ mindmap
 
 ```diff
 @@  Experience  @@
-+ 3+ years: Poland · Uzbekistan
++ 4+ years: Poland · Uzbekistan
 
 @@  Education  @@
 + B.S. CSE @ Sejong University (2023–2027)
