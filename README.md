@@ -2,7 +2,7 @@
 <img src="https://capsule-render.vercel.app/api?type=venom&height=180&color=gradient&customColorList=12,20,24&text=Hey!%20I'm%20Simon&fontSize=50&fontAlign=50&fontAlignY=45" width="100%" />
 
 <div align="center">
-<a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&duration=3000&pause=1000&color=00D9FF&center=true&vCenter=true&width=600&height=40&lines=Full-Stack+%26+AI+Engineer+%F0%9F%92%BB;3%2B+Years+%C2%B7+Poland+%26+Uzbekistan+%F0%9F%8C%8D;NestJS+%C2%B7+GraphQL+%C2%B7+Next.js+%C2%B7+React+%E2%9A%A1;Building+with+LLMs+%26+Computer+Vision+%F0%9F%A4%96" alt="Typing SVG" /></a>
+<a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&duration=3000&pause=1000&color=00D9FF&center=true&vCenter=true&width=600&height=40&lines=Full-Stack+%26+AI+Engineer+%F0%9F%92%BB;4%2B+Years+%C2%B7+Poland+%26+Uzbekistan+%F0%9F%8C%8D;NestJS+%C2%B7+GraphQL+%C2%B7+Next.js+%C2%B7+React+%E2%9A%A1;Building+with+LLMs+%26+Computer+Vision+%F0%9F%A4%96" alt="Typing SVG" /></a>
 </div>
 
 <img align="right" height="230" src="https://user-images.githubusercontent.com/74038190/229223263-cf2e4b07-2615-4f87-9c38-e37600f8381a.gif" />
