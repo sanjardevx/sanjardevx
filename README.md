@@ -13,7 +13,7 @@
 #### 💼 4+ years of experience in Poland 🇵🇱 and Uzbekistan 🇺🇿
 #### 🎓 B.S. Computer Science & Engineering, Sejong University (2023–2027)
 #### 🛠️ Building web apps end to end: API, database, frontend and deploy
-#### 🤖 Exploring AI lately: LLMs and computer vision
+#### 🤖 Shipping LLM features in production: RAG, tool calling, structured output
 #### 🌱 Into clean code, good UX and shipping real products
 #### 🇰🇷 서울 거주 풀스택 · AI 개발자 | 폴란드·우즈베키스탄 4년+ 경력 | 세종대학교 컴퓨터공학 | TypeScript · Python · LLM
 
